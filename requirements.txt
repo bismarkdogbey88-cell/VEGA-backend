@@ -1,0 +1,11 @@
+anthropic
+SpeechRecognition
+edge-tts
+pygame
+pyttsx3
+psutil
+pyautogui
+pyperclip
+pillow
+pyaudio
+flask
